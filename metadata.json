@@ -1,0 +1,8 @@
+{
+  "name": "Expense Tracker",
+  "description": "A simple, modern, offline-first PWA for tracking expenses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
